@@ -1,0 +1,284 @@
+/* ===========================
+   MEMBERSHIP FORM MODAL
+   =========================== */
+.membership-modal {
+    display: none;
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(0, 0, 0, 0);
+    z-index: var(--z-modal);
+    transition: background 0.3s ease;
+    align-items: center;
+    justify-content: center;
+    overflow-y: auto;
+    padding: var(--space-lg);
+}
+
+.membership-modal.active {
+    display: flex !important;
+    background: rgba(0, 0, 0, 0.85);
+}
+
+.membership-modal-content {
+    background: white;
+    border-radius: var(--radius-2xl);
+    width: 100%;
+    max-width: 600px;
+    max-height: 85vh;
+    overflow: hidden;
+    box-shadow: var(--shadow-xl);
+    transform: translateY(50px) scale(0.95);
+    opacity: 0;
+    transition: all 0.4s cubic-bezier(0.34, 1.56, 0.64, 1);
+    position: relative;
+    display: flex;
+    flex-direction: column;
+}
+
+.membership-modal.active .membership-modal-content {
+    transform: translateY(0) scale(1);
+    opacity: 1;
+}
+
+.membership-modal-header {
+    background: var(--gradient-primary);
+    color: white;
+    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-2xl) var(--radius-2xl) 0 0;
+    position: relative;
+    flex-shrink: 0;
+}
+
+.membership-modal-header h2 {
+    margin: 0;
+    font-size: 1.5rem;
+    color: white;
+}
+
+.membership-modal-header p {
+    margin: 0.25rem 0 0;
+    opacity: 0.9;
+    color: white;
+    font-size: 0.875rem;
+}
+
+.membership-modal-close {
+    position: absolute;
+    top: 1rem;
+    right: 1rem;
+    background: rgba(255, 255, 255, 0.2);
+    border: none;
+    color: white;
+    width: 36px;
+    height: 36px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 1.125rem;
+    cursor: pointer;
+    transition: all var(--transition-base);
+}
+
+.membership-modal-close:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: rotate(90deg);
+}
+
+.membership-modal-body {
+    padding: 1.5rem;
+    overflow-y: auto;
+    flex: 1;
+}
+
+/* Custom scrollbar for modal body */
+.membership-modal-body::-webkit-scrollbar {
+    width: 8px;
+}
+
+.membership-modal-body::-webkit-scrollbar-track {
+    background: transparent;
+}
+
+.membership-modal-body::-webkit-scrollbar-thumb {
+    background: rgba(30, 58, 138, 0.2);
+    border-radius: 10px;
+}
+
+.membership-modal-body::-webkit-scrollbar-thumb:hover {
+    background: rgba(30, 58, 138, 0.3);
+}
+
+.membership-form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-md);
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--space-xs);
+}
+
+.form-group label {
+    font-weight: var(--font-semibold);
+    color: var(--text-dark);
+    font-size: 0.75rem;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-group label .required {
+    color: var(--accent-orange);
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    padding: 0.625rem 0.875rem;
+    border: 2px solid rgba(30, 58, 138, 0.1);
+    border-radius: var(--radius-md);
+    font-size: 0.875rem;
+    transition: all var(--transition-base);
+    background: var(--bg-light);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    outline: none;
+    border-color: var(--accent-orange);
+    background: white;
+    box-shadow: 0 0 0 3px rgba(255, 107, 53, 0.1);
+}
+
+.form-row {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: var(--space-md);
+}
+
+.membership-plans {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: var(--space-sm);
+    margin-top: var(--space-xs);
+}
+
+.plan-option {
+    position: relative;
+}
+
+.plan-option input[type="radio"] {
+    position: absolute;
+    opacity: 0;
+}
+
+.plan-label {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 0.75rem;
+    border: 2px solid rgba(30, 58, 138, 0.1);
+    border-radius: var(--radius-lg);
+    cursor: pointer;
+    transition: all var(--transition-base);
+    background: var(--bg-light);
+    text-align: center;
+}
+
+.plan-option input[type="radio"]:checked+.plan-label {
+    border-color: var(--accent-orange);
+    background: rgba(255, 107, 53, 0.05);
+}
+
+.plan-label .plan-name {
+    font-weight: var(--font-bold);
+    color: var(--text-dark);
+    margin-bottom: 0.25rem;
+    font-size: 0.875rem;
+}
+
+.plan-label .plan-price {
+    font-size: 1.5rem;
+    font-weight: var(--font-extrabold);
+    color: var(--accent-orange);
+    margin-bottom: 0.25rem;
+    line-height: 1;
+}
+
+.plan-label .plan-period {
+    font-size: 0.7rem;
+    color: var(--text-medium);
+}
+
+.checkbox-group {
+    display: flex;
+    align-items: flex-start;
+    gap: var(--space-sm);
+}
+
+.checkbox-group input[type="checkbox"] {
+    margin-top: 2px;
+    width: 16px;
+    height: 16px;
+    cursor: pointer;
+}
+
+.checkbox-group label {
+    font-size: 0.8125rem;
+    font-weight: var(--font-normal);
+    text-transform: none;
+    letter-spacing: normal;
+    cursor: pointer;
+}
+
+.form-actions {
+    display: flex;
+    gap: var(--space-sm);
+    margin-top: var(--space-md);
+}
+
+.form-actions .btn {
+    flex: 1;
+    padding: 0.625rem 1.25rem;
+    font-size: 0.875rem;
+}
+
+.form-message {
+    padding: var(--space-md);
+    border-radius: var(--radius-md);
+    text-align: center;
+    font-weight: var(--font-medium);
+    display: none;
+}
+
+.form-message.success {
+    background: rgba(40, 167, 69, 0.1);
+    color: #28a745;
+    border: 1px solid #28a745;
+}
+
+.form-message.error {
+    background: rgba(220, 53, 69, 0.1);
+    color: #dc3545;
+    border: 1px solid #dc3545;
+}
+
+@media (max-width: 768px) {
+    .form-row {
+        grid-template-columns: 1fr;
+    }
+
+    .membership-plans {
+        grid-template-columns: 1fr;
+    }
+
+    .membership-modal-body {
+        padding: var(--space-2xl) var(--space-lg);
+    }
+}

@@ -1,0 +1,229 @@
+/* ===========================
+   NUTRITION SECTION
+   =========================== */
+.nutrition-section {
+    background: white;
+}
+
+.nutrition-card {
+    background: white;
+    border: 2px solid rgba(30, 58, 138, 0.1);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-3xl);
+    transition: all var(--transition-base);
+    height: 100%;
+    position: relative;
+}
+
+.nutrition-card.featured {
+    border-color: var(--accent-orange);
+    box-shadow: var(--shadow-soft);
+}
+
+.featured-badge {
+    position: absolute;
+    top: -12px;
+    right: 20px;
+    background: var(--gradient-accent);
+    color: white;
+    padding: var(--space-sm) var(--space-lg);
+    border-radius: var(--radius-full);
+    font-size: var(--text-sm);
+    font-weight: var(--font-semibold);
+}
+
+.nutrition-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-orange);
+}
+
+.nutrition-icon {
+    width: 80px;
+    height: 80px;
+    background: var(--gradient-primary);
+    border-radius: var(--radius-lg);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: var(--text-4xl);
+    color: white;
+    margin-bottom: var(--space-lg);
+    box-shadow: var(--shadow-soft);
+}
+
+.nutrition-card h3 {
+    font-size: var(--text-2xl);
+    margin-bottom: var(--space-md);
+    color: var(--text-dark);
+}
+
+.nutrition-card p {
+    color: var(--text-medium);
+    margin-bottom: var(--space-lg);
+}
+
+.nutrition-features {
+    list-style: none;
+    padding: 0;
+    margin-bottom: var(--space-xl);
+}
+
+.nutrition-features li {
+    padding: var(--space-sm) 0;
+    color: var(--text-medium);
+    display: flex;
+    align-items: center;
+    gap: var(--space-sm);
+}
+
+.nutrition-features i {
+    color: var(--accent-orange);
+    font-size: var(--text-sm);
+}
+
+/* ===========================
+   TRAINERS SECTION
+   =========================== */
+.trainers-section {
+    background: var(--bg-light);
+}
+
+.trainer-card {
+    background: white;
+    border-radius: var(--radius-2xl);
+    overflow: hidden;
+    box-shadow: var(--shadow-sm);
+    transition: all var(--transition-base);
+}
+
+.trainer-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-xl);
+}
+
+.trainer-image {
+    position: relative;
+    padding-top: 100%;
+    background: var(--bg-gradient-dark);
+    overflow: hidden;
+}
+
+.trainer-placeholder {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 4rem;
+    color: rgba(255, 255, 255, 0.3);
+}
+
+.trainer-info {
+    padding: var(--space-xl);
+    text-align: center;
+}
+
+.trainer-info h4 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-sm);
+    color: var(--text-dark);
+}
+
+.trainer-specialty {
+    color: var(--accent-orange);
+    font-weight: var(--font-semibold);
+    margin-bottom: var(--space-md);
+}
+
+.trainer-stats {
+    display: flex;
+    justify-content: center;
+    gap: var(--space-md);
+    margin-top: var(--space-md);
+}
+
+.trainer-stats span {
+    display: flex;
+    align-items: center;
+    gap: var(--space-xs);
+    font-size: var(--text-sm);
+    color: var(--text-medium);
+}
+
+.trainer-stats i {
+    color: var(--primary-blue);
+}
+
+/* ===========================
+   TRANSFORMATION SECTION
+   =========================== */
+.transformation-section {
+    background: white;
+}
+
+.transformation-card {
+    background: var(--bg-light);
+    border: 2px solid rgba(30, 58, 138, 0.1);
+    border-radius: var(--radius-2xl);
+    padding: var(--space-3xl);
+    transition: all var(--transition-base);
+    height: 100%;
+}
+
+.transformation-card:hover {
+    transform: translateY(-10px);
+    box-shadow: var(--shadow-lg);
+    border-color: var(--accent-orange);
+    background: white;
+}
+
+.transformation-stats {
+    display: flex;
+    gap: var(--space-md);
+    margin-bottom: var(--space-xl);
+}
+
+.stat-badge {
+    background: var(--gradient-primary);
+    color: white;
+    padding: var(--space-md) var(--space-lg);
+    border-radius: var(--radius-lg);
+    text-align: center;
+    flex: 1;
+}
+
+.stat-value {
+    display: block;
+    font-size: var(--text-3xl);
+    font-weight: var(--font-extrabold);
+    line-height: 1;
+}
+
+.stat-unit {
+    display: block;
+    font-size: var(--text-sm);
+    margin-top: var(--space-xs);
+    opacity: 0.9;
+}
+
+.transformation-card h4 {
+    font-size: var(--text-xl);
+    margin-bottom: var(--space-md);
+    color: var(--text-dark);
+}
+
+.transformation-card p {
+    color: var(--text-medium);
+    font-style: italic;
+    line-height: var(--leading-relaxed);
+    margin-bottom: var(--space-lg);
+}
+
+.transformation-author {
+    color: var(--accent-orange);
+    font-weight: var(--font-semibold);
+}

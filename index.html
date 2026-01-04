@@ -1,0 +1,609 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Click Fit - Elevate Your Wellness Journey</title>
+
+    <!-- <link rel="icon" type="image/png" href="favicon.png"> -->
+
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&family=Inter:wght@300;400;500;600;700;800&family=DM+Sans:wght@300;400;500;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/variables.css">
+    <link rel="stylesheet" href="assets/css/base.css">
+    <link rel="stylesheet" href="assets/css/components.css">
+    <link rel="stylesheet" href="assets/css/sections.css">
+    <link rel="stylesheet" href="assets/css/new-sections.css">
+    <link rel="stylesheet" href="assets/css/membership-form.css">
+    <link rel="stylesheet" href="assets/css/utilities.css">
+</head>
+
+<body>
+
+    <!-- Preloader -->
+    <div id="preloader">
+        <div class="loader">
+            <i class="fas fa-weight-hanging"></i>
+            <div class="loading-text">CLICK FIT</div>
+        </div>
+    </div>
+
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="container">
+            <a class="navbar-brand" href="#home">
+                <i class="fas fa-weight-hanging"></i>
+                <span class="brand-text">CLICK<span class="brand-highlight">FIT</span></span>
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link active" href="#home">Home</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#classes">Classes</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#nutrition">Nutrition</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#trainers">Trainers</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#transformation">Results</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#gallery">Gallery</a></li>
+                    <li class="nav-item"><a class="nav-link btn-join" href="#join">Join Now</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero-section">
+        <div class="container">
+            <div class="hero-grid">
+                <div class="hero-content">
+                    <h1 class="hero-title" data-aos="fade-up" data-aos-delay="200">
+                        Elevate Your<br>
+                        <span class="gradient-text">Wellness Journey</span>
+                    </h1>
+                    <p class="hero-description" data-aos="fade-up" data-aos-delay="400">
+                        Experience fitness reimagined with personalized training, mindful movement, and holistic
+                        wellness designed for your transformation.
+                    </p>
+                    <div class="hero-actions" data-aos="fade-up" data-aos-delay="600">
+                        <button class="btn btn-primary btn-lg">
+                            <span>Start Free Trial</span>
+                            <i class="fas fa-arrow-right"></i>
+                        </button>
+                        <button class="btn btn-secondary btn-lg">
+                            <i class="fas fa-play-circle"></i>
+                            <span>Watch Story</span>
+                        </button>
+                    </div>
+                    <div class="hero-stats" data-aos="fade-up" data-aos-delay="800">
+                        <div class="stat-item">
+                            <div class="stat-number">15K+</div>
+                            <div class="stat-label">Members</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">50+</div>
+                            <div class="stat-label">Expert Trainers</div>
+                        </div>
+                        <div class="stat-divider"></div>
+                        <div class="stat-item">
+                            <div class="stat-number">100+</div>
+                            <div class="stat-label">Classes Weekly</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="hero-visual" data-aos="fade-left" data-aos-delay="400">
+                    <!-- Decorative element -->
+                </div>
+            </div>
+        </div>
+        <div class="scroll-indicator">
+            <div class="mouse"></div>
+        </div>
+    </section>
+
+    <!-- API Data Section -->
+    <section id="api-data" class="api-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-bolt"></i> Live Feed</span>
+                <h2 class="section-title">Real-Time Updates</h2>
+                <p class="section-subtitle">Dynamic data from our API integration</p>
+            </div>
+            <div id="api-content" class="row">
+                <div class="col-12 text-center">
+                    <div class="spinner-border text-primary" role="status">
+                        <span class="visually-hidden">Loading...</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Classes Section -->
+    <section id="classes" class="classes-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-fire"></i> Our Programs</span>
+                <h2 class="section-title">Discover Your Path</h2>
+                <p class="section-subtitle">Choose your journey to wellness</p>
+            </div>
+            <div class="bento-grid">
+                <div class="class-card card-large" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card-icon">
+                        <i class="fas fa-dumbbell"></i>
+                    </div>
+                    <h3>Strength & Conditioning</h3>
+                    <p>Build explosive power and muscle mass with our advanced strength training programs</p>
+                    <a href="#error" class="card-link">Explore →</a>
+                </div>
+                <div class="class-card card-large" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card-icon">
+                        <i class="fas fa-running"></i>
+                    </div>
+                    <h3>HIIT & Group Training</h3>
+                    <p>High-intensity workouts designed to maximize calorie burn and boost metabolism</p>
+                    <a href="#error" class="card-link">Explore →</a>
+                </div>
+                <div class="class-card card-medium" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card-icon">
+                        <i class="fas fa-spa"></i>
+                    </div>
+                    <h3>Yoga & Pilates</h3>
+                    <p>Enhance flexibility, balance, and mental clarity</p>
+                    <a href="#error" class="card-link">Explore →</a>
+                </div>
+                <div class="class-card card-medium" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card-icon">
+                        <i class="fas fa-heartbeat"></i>
+                    </div>
+                    <h3>Circuit Training</h3>
+                    <p>Fast-paced workouts for total body transformation</p>
+                    <a href="#error" class="card-link">Explore →</a>
+                </div>
+                <div class="class-card card-medium" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card-icon">
+                        <i class="fas fa-medal"></i>
+                    </div>
+                    <h3>Athletic Performance</h3>
+                    <p>Sport-specific training to elevate your abilities</p>
+                    <a href="#error" class="card-link">Explore →</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Nutrition Section -->
+    <section id="nutrition" class="nutrition-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-apple-alt"></i> Fuel Your Body</span>
+                <h2 class="section-title">Nutrition Plans</h2>
+                <p class="section-subtitle">Customized meal plans to support your fitness goals</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="nutrition-card">
+                        <div class="nutrition-icon">
+                            <i class="fas fa-fire"></i>
+                        </div>
+                        <h3>Weight Loss</h3>
+                        <p>Calorie-controlled meals designed to burn fat while maintaining muscle mass</p>
+                        <ul class="nutrition-features">
+                            <li><i class="fas fa-check"></i> Macro tracking</li>
+                            <li><i class="fas fa-check"></i> Meal prep guides</li>
+                            <li><i class="fas fa-check"></i> Recipe library</li>
+                        </ul>
+                        <a href="#error" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="nutrition-card featured">
+                        <div class="featured-badge">Most Popular</div>
+                        <div class="nutrition-icon">
+                            <i class="fas fa-dumbbell"></i>
+                        </div>
+                        <h3>Muscle Gain</h3>
+                        <p>High-protein nutrition to maximize muscle growth and recovery</p>
+                        <ul class="nutrition-features">
+                            <li><i class="fas fa-check"></i> Protein optimization</li>
+                            <li><i class="fas fa-check"></i> Supplement guide</li>
+                            <li><i class="fas fa-check"></i> Timing strategies</li>
+                        </ul>
+                        <a href="#error" class="btn btn-primary">Get Started</a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="nutrition-card">
+                        <div class="nutrition-icon">
+                            <i class="fas fa-heartbeat"></i>
+                        </div>
+                        <h3>Performance</h3>
+                        <p>Optimized nutrition for athletes and peak performance</p>
+                        <ul class="nutrition-features">
+                            <li><i class="fas fa-check"></i> Energy optimization</li>
+                            <li><i class="fas fa-check"></i> Recovery meals</li>
+                            <li><i class="fas fa-check"></i> Hydration plans</li>
+                        </ul>
+                        <a href="#error" class="btn btn-outline">Learn More</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Trainers Section -->
+    <section id="trainers" class="trainers-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-users"></i> Meet The Team</span>
+                <h2 class="section-title">Expert Trainers</h2>
+                <p class="section-subtitle">Certified professionals dedicated to your success</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="trainer-card">
+                        <div class="trainer-image">
+                            <div class="trainer-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h4>Mike Johnson</h4>
+                            <p class="trainer-specialty">Strength & Conditioning</p>
+                            <div class="trainer-stats">
+                                <span><i class="fas fa-certificate"></i> 10+ Years</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="trainer-card">
+                        <div class="trainer-image">
+                            <div class="trainer-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h4>Sarah Lee</h4>
+                            <p class="trainer-specialty">HIIT & Cardio</p>
+                            <div class="trainer-stats">
+                                <span><i class="fas fa-certificate"></i> 8+ Years</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="trainer-card">
+                        <div class="trainer-image">
+                            <div class="trainer-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h4>Anna Smith</h4>
+                            <p class="trainer-specialty">Yoga & Wellness</p>
+                            <div class="trainer-stats">
+                                <span><i class="fas fa-certificate"></i> 12+ Years</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-3 col-md-6" data-aos="zoom-in" data-aos-delay="400">
+                    <div class="trainer-card">
+                        <div class="trainer-image">
+                            <div class="trainer-placeholder">
+                                <i class="fas fa-user"></i>
+                            </div>
+                        </div>
+                        <div class="trainer-info">
+                            <h4>Tom Harris</h4>
+                            <p class="trainer-specialty">CrossFit & Athletics</p>
+                            <div class="trainer-stats">
+                                <span><i class="fas fa-certificate"></i> 9+ Years</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Transformation Section -->
+    <section id="transformation" class="transformation-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-trophy"></i> Success Stories</span>
+                <h2 class="section-title">Real Transformations</h2>
+                <p class="section-subtitle">See the incredible results our members achieve</p>
+            </div>
+            <div class="row g-4">
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="transformation-card">
+                        <div class="transformation-stats">
+                            <div class="stat-badge">
+                                <span class="stat-value">-30</span>
+                                <span class="stat-unit">lbs</span>
+                            </div>
+                            <div class="stat-badge">
+                                <span class="stat-value">12</span>
+                                <span class="stat-unit">weeks</span>
+                            </div>
+                        </div>
+                        <h4>Weight Loss Journey</h4>
+                        <p>"Click Fit changed my life! The personalized training and nutrition plan helped me lose 30
+                            pounds in just 3 months."</p>
+                        <div class="transformation-author">
+                            <strong>- Jessica M.</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="transformation-card">
+                        <div class="transformation-stats">
+                            <div class="stat-badge">
+                                <span class="stat-value">+15</span>
+                                <span class="stat-unit">lbs</span>
+                            </div>
+                            <div class="stat-badge">
+                                <span class="stat-value">16</span>
+                                <span class="stat-unit">weeks</span>
+                            </div>
+                        </div>
+                        <h4>Muscle Building</h4>
+                        <p>"The strength training program is incredible. I gained 15 pounds of lean muscle and feel
+                            stronger than ever!"</p>
+                        <div class="transformation-author">
+                            <strong>- David R.</strong>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="transformation-card">
+                        <div class="transformation-stats">
+                            <div class="stat-badge">
+                                <span class="stat-value">100%</span>
+                                <span class="stat-unit">energy</span>
+                            </div>
+                            <div class="stat-badge">
+                                <span class="stat-value">8</span>
+                                <span class="stat-unit">weeks</span>
+                            </div>
+                        </div>
+                        <h4>Complete Lifestyle Change</h4>
+                        <p>"Not just about fitness, Click Fit taught me how to live healthier. My energy levels have
+                            never been better!"</p>
+                        <div class="transformation-author">
+                            <strong>- Maria L.</strong>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Membership Form Modal -->
+    <div id="membership-modal" class="membership-modal">
+        <div class="membership-modal-content">
+            <div class="membership-modal-header">
+                <h2>Join Click Fit Today!</h2>
+                <p>Start your transformation journey with us</p>
+                <button class="membership-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="membership-modal-body">
+                <form id="membership-form" class="membership-form">
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>First Name <span class="required">*</span></label>
+                            <input type="text" name="firstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label>Last Name <span class="required">*</span></label>
+                            <input type="text" name="lastName" required placeholder="Doe">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Email Address <span class="required">*</span></label>
+                        <input type="email" name="email" required placeholder="john.doe@example.com">
+                    </div>
+
+                    <div class="form-row">
+                        <div class="form-group">
+                            <label>Phone Number <span class="required">*</span></label>
+                            <input type="tel" name="phone" required placeholder="+1 (555) 123-4567">
+                        </div>
+                        <div class="form-group">
+                            <label>Age</label>
+                            <input type="number" name="age" min="16" max="100" placeholder="25">
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Fitness Goal <span class="required">*</span></label>
+                        <select name="fitnessGoal" required>
+                            <option value="">Select your goal</option>
+                            <option value="weight-loss">Weight Loss</option>
+                            <option value="muscle-gain">Muscle Gain</option>
+                            <option value="general-fitness">General Fitness</option>
+                            <option value="athletic-performance">Athletic Performance</option>
+                            <option value="wellness">Wellness & Flexibility</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Choose Your Plan <span class="required">*</span></label>
+                        <div class="membership-plans">
+                            <div class="plan-option">
+                                <input type="radio" id="plan-monthly" name="membershipPlan" value="monthly" required>
+                                <label for="plan-monthly" class="plan-label">
+                                    <span class="plan-name">Monthly</span>
+                                    <span class="plan-price">$49</span>
+                                    <span class="plan-period">per month</span>
+                                </label>
+                            </div>
+                            <div class="plan-option">
+                                <input type="radio" id="plan-quarterly" name="membershipPlan" value="quarterly">
+                                <label for="plan-quarterly" class="plan-label">
+                                    <span class="plan-name">Quarterly</span>
+                                    <span class="plan-price">$129</span>
+                                    <span class="plan-period">3 months</span>
+                                </label>
+                            </div>
+                            <div class="plan-option">
+                                <input type="radio" id="plan-annual" name="membershipPlan" value="annual">
+                                <label for="plan-annual" class="plan-label">
+                                    <span class="plan-name">Annual</span>
+                                    <span class="plan-price">$449</span>
+                                    <span class="plan-period">12 months</span>
+                                </label>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="form-group">
+                        <label>Additional Comments</label>
+                        <textarea name="comments" rows="4"
+                            placeholder="Tell us about your fitness experience or any special requirements..."></textarea>
+                    </div>
+
+                    <div class="checkbox-group">
+                        <input type="checkbox" id="terms" name="terms" required>
+                        <label for="terms">I agree to the terms and conditions and privacy policy <span
+                                class="required">*</span></label>
+                    </div>
+
+                    <div id="form-message" class="form-message"></div>
+
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary" onclick="closeMembershipModal()">Cancel</button>
+                        <button type="submit" class="btn btn-primary">
+                            <i class="fas fa-check"></i>
+                            <span>Submit Application</span>
+                        </button>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Gallery Section -->
+    <section id="gallery" class="gallery-section">
+        <div class="container">
+            <div class="section-header" data-aos="fade-up">
+                <span class="section-tag"><i class="fas fa-images"></i> Your Journey</span>
+                <h2 class="section-title">Share Your Transformation</h2>
+                <p class="section-subtitle">Upload your progress photos</p>
+            </div>
+            <div class="row justify-content-center">
+                <div class="col-lg-8" data-aos="fade-up" data-aos-delay="200">
+                    <div id="drop-zone" class="upload-zone">
+                        <div class="upload-zone-icon">
+                            <i class="fas fa-cloud-upload-alt"></i>
+                        </div>
+                        <h3>Drag & Drop Images Here</h3>
+                        <p>or click to browse your files</p>
+                        <div class="supported-formats">
+                            <span>Supported: JPG, PNG, GIF, WebP</span>
+                        </div>
+                        <input type="file" id="file-input" accept="image/*" multiple hidden>
+                    </div>
+                    <div id="preview-container" class="preview-container mt-4"></div>
+                    <div id="upload-message" class="upload-message mt-3"></div>
+                    <div class="text-center mt-4">
+                        <button id="view-gallery-btn" class="btn btn-primary btn-lg">
+                            <i class="fas fa-images"></i>
+                            <span>View Gallery</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Modal -->
+    <div id="gallery-modal" class="gallery-modal">
+        <div class="gallery-modal-content">
+            <div class="gallery-modal-header">
+                <h2><i class="fas fa-images"></i> Uploaded Gallery</h2>
+                <button class="gallery-modal-close">
+                    <i class="fas fa-times"></i>
+                </button>
+            </div>
+            <div class="gallery-modal-body">
+                <div id="gallery-grid" class="gallery-grid"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="footer-brand">
+                        <i class="fas fa-weight-hanging"></i>
+                        <span>CLICK<span class="highlight">FIT</span></span>
+                    </div>
+                    <p>Transform your body and mind with elite trainers and premium facilities</p>
+                    <div class="social-links">
+                        <a href="#error"><i class="fab fa-facebook"></i></a>
+                        <a href="#error"><i class="fab fa-instagram"></i></a>
+                        <a href="#error"><i class="fab fa-twitter"></i></a>
+                        <a href="#error"><i class="fab fa-youtube"></i></a>
+                    </div>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <h5>Quick Links</h5>
+                    <ul class="footer-links">
+                        <li><a href="#classes"><i class="fas fa-chevron-right"></i> Classes</a></li>
+                        <li><a href="#features"><i class="fas fa-chevron-right"></i> Features</a></li>
+                        <li><a href="#schedule"><i class="fas fa-chevron-right"></i> Schedule</a></li>
+                        <li><a href="#error"><i class="fas fa-chevron-right"></i> Membership</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 col-md-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <h5>Contact Info</h5>
+                    <ul class="footer-contact">
+                        <li><i class="fas fa-map-marker-alt"></i> 123 Fitness Street, Gym City</li>
+                        <li><i class="fas fa-phone"></i> +1 (555) 123-4567</li>
+                        <li><i class="fas fa-envelope"></i> info@clickfit.com</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="footer-bottom" data-aos="fade-up" data-aos-delay="400">
+                <p>&copy; Click Fit. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- jQuery -->
+    <script src="https://code.jquery.com/jquery-3.7.0.min.js"></script>
+
+    <!-- Bootstrap JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+
+    <!-- AOS Animation -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+
+    <!-- Custom JS -->
+    <script type="module" src="assets/js/main.js"></script>
+</body>
+
+</html>
